@@ -28,6 +28,23 @@ A hands-on Windows host forensic investigation focused on analysing Sysmon event
 
 To investigate suspicious endpoint activity, correlate forensic events, and reconstruct attacker actions using Windows forensic artefacts.
 
+## Lab Environment & Attribution
+
+This investigation was conducted as part of a hands-on Windows Digital Forensics and Incident Response (DFIR) lab exercise on **TryHackMe**.
+
+The exercise provided Windows Security and Sysmon event log datasets for forensic investigation. The analysis focused on:
+
+- Windows authentication and logon activity
+- Privileged group membership modifications
+- Suspicious executable download activity
+- DNS queries and outbound network connections
+- PowerShell command history analysis
+- Evidence documentation and event correlation
+
+The investigation, evidence screenshots, technical observations, and documentation were organized into this repository as part of my practical learning and DFIR portfolio.
+
+**Disclaimer:** This is a controlled lab investigation, not an investigation of a real-world organizational breach. Findings are limited to the evidence available in the provided datasets.
+
 ---
 
 <p align="center">Windows DFIR | Event Analysis | Threat Investigation</p>
