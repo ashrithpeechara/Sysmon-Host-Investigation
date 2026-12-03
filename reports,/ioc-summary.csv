@@ -1,0 +1,8 @@
+Indicator_Type,Indicator,Value,Associated_User,Source_Event,Notes
+File,Filename,ckjg.exe,sarah.miller,Sysmon Event ID 11,Downloaded executable
+File,File_Path,C:\Users\sarah.miller\Downloads\ckjg.exe,sarah.miller,Sysmon Event ID 11,File location
+URL,Download_URL,http://gettsverify.com/bgj3/ckjg.exe,sarah.miller,Sysmon Event ID 15,Zone.Identifier metadata
+Domain,DNS_Query,fysheflash.click,sarah.miller,Sysmon Event ID 22,Observed DNS query
+IPv4,Destination_IP,193.46.217.4,sarah.miller,Sysmon Event ID 3,Outbound network connection
+Port,Destination_Port,7777,sarah.miller,Sysmon Event ID 3,TCP destination port
+Protocol,Network_Protocol,TCP,sarah.miller,Sysmon Event ID 3,Observed network protocol
